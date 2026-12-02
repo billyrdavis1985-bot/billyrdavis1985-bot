@@ -4,7 +4,7 @@ Generated automatically for the profile cards. No manual merge of this branch is
 
 One entry per project. GitHub releases take precedence when available. Otherwise the entry shows the latest commit on the default branch.
 
-- **ForgeVigil** · 2026-11-19 · Commit · [Site: let the sample dashboard load its fonts](https://github.com/billyrdavis1985-bot/ForgeVigil/commit/0b1245c260d397fdeba7e2c1e5ca7cebb8013986)
+- **ForgeVigil** · 2026-12-01 · Commit · [Name Hudson Forge Technologies LLC as developer; add its security contact](https://github.com/billyrdavis1985-bot/ForgeVigil/commit/bb6ebd4e3d7a89b1d5693ae1c3282a6419592451)
 - **Forge Agent** · 2026-10-14 · Commit · [guards: provenance gate for cited run ids (warn mode)](https://github.com/billyrdavis1985-bot/forge-agent/commit/7260518e7090b1f8df391afbb112f570b4618f51)
 - **HF Critic** · 2026-08-04 · Commit · [Correct inflation factor: 0.500/0.125 = 4.0x, not 3.8x (rounded-input error)](https://github.com/billyrdavis1985-bot/hf-critic/commit/b4b1c9db33277fc20df4427edae59051bff04bdb)
 - **QNN-P1** · 2026-07-23 · Commit · [README v2 wins over web edit](https://github.com/billyrdavis1985-bot/IRMB_QNN-P1_DriftArchive_HardwareValidation/commit/a484e91cd12549ac89ec652f114279d745a8eed8)
@@ -13,7 +13,7 @@ One entry per project. GitHub releases take precedence when available. Otherwise
 
 ## Current research
 
-Directions reviewed 2026-11-17. Repository activity refreshed 2026-11-30 UTC. Directions are curated separately from repository activity; a commit is not a completed research milestone.
+Directions reviewed 2026-11-17. Repository activity refreshed 2026-12-02 UTC. Directions are curated separately from repository activity; a commit is not a completed research milestone.
 
 ### Mini-AURION
 
@@ -34,7 +34,7 @@ Commit · 2026-10-19 · [Multiverse Amendment MV-A1: preflight stops on maintena
 
 ## Repository statistics
 
-Public GitHub metadata checked 2026-11-30 UTC. All public repositories owned by billyrdavis1985-bot are included, including forks and archived projects. Private repositories are excluded.
+Public GitHub metadata checked 2026-12-02 UTC. All public repositories owned by billyrdavis1985-bot are included, including forks and archived projects. Private repositories are excluded.
 
 **57 public repositories · 40 originals · 17 forks · 64 stars on originals**
 

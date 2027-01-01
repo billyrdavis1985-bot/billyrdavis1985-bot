@@ -13,13 +13,13 @@ One entry per project. GitHub releases take precedence when available. Otherwise
 
 ## Current research
 
-Directions reviewed 2026-11-17. Repository activity refreshed 2026-12-31 UTC. Directions are curated separately from repository activity; a commit is not a completed research milestone.
+Directions reviewed 2026-11-17. Repository activity refreshed 2027-01-01 UTC. Directions are curated separately from repository activity; a commit is not a completed research milestone.
 
 ### Mini-AURION
 
 **B2 demo recorded** · Next: Develop B3 collaboration through verified shared notes.
 
-Commit · 2026-12-31 · [Record B4 run 8 (miss on one item, analyst v2)](https://github.com/billyrdavis1985-bot/Mini_AURION/commit/c26901ee2132632a6546e4f6e0ac755a9795a81f)
+Commit · 2027-01-01 · [Close B4 and finish the outside review&\#x27;s docs](https://github.com/billyrdavis1985-bot/Mini_AURION/commit/bff8d76b96f844a2031b62ca34d099e2a711aa18)
 
 [Evidence for the direction](https://github.com/billyrdavis1985-bot/Mini_AURION/blob/9e0e7bdb17c20c2b982d518ed72f64a330c33161/docs/demos/B2.md)
 
@@ -34,7 +34,7 @@ Commit · 2026-10-19 · [Multiverse Amendment MV-A1: preflight stops on maintena
 
 ## Repository statistics
 
-Public GitHub metadata checked 2026-12-31 UTC. All public repositories owned by billyrdavis1985-bot are included, including forks and archived projects. Private repositories are excluded.
+Public GitHub metadata checked 2027-01-01 UTC. All public repositories owned by billyrdavis1985-bot are included, including forks and archived projects. Private repositories are excluded.
 
 **57 public repositories · 40 originals · 17 forks · 65 stars on originals**
 
